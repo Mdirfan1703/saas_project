@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Small fallback styles for non-tailwind usage (keeps previous layout) */
+.error {
+  color: #dc2626;
+  margin: 1rem 0;
+}
